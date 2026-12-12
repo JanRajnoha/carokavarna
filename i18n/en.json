@@ -134,7 +134,7 @@
     "res.book": "Book a table",
     "res.note": "Bookings are managed via CRM Cloud Cash",
     "ig.follow": "Follow us on Instagram →",
-    "footer.made": "Made with magic by <span class=\"footer__nowrap\"><a class=\"footer__credit\" href=\"https://github.com/JanRajnoha\" target=\"_blank\" rel=\"noopener\">Jan Rajnoha</a> · Brno</span>",
+    "footer.made": "Made with magic by <span class=\"footer__nowrap\"><a class=\"footer__credit\" href=\"https://janrajnoha.cz\" target=\"_blank\" rel=\"noopener\">Jan Rajnoha</a> · Brno</span>",
     "stamp.l1": "Only",
     "stamp.l2": "here",
     "legal.operator": "Operator",

@@ -1376,6 +1376,16 @@ a.feature:hover, a.feature:focus-visible {
   color: var(--c-text-muted);
   text-align: center;
 }
+.footer__nowrap { white-space: nowrap; }
+.footer__credit {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-underline-offset: .2em;
+  transition: color .2s, text-decoration-color .2s;
+}
+.footer__credit:hover,
+.footer__credit:focus-visible { color: var(--c-accent); text-decoration-color: currentColor; }
 
 /* ---------- Sparkles ---------- */
 
